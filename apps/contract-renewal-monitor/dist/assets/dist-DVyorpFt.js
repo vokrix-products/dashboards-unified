@@ -1,0 +1,1 @@
+import{a as e,n as t,t as n}from"./jsx-runtime-D3jfb0Ew.js";var r=e(t(),1),i=n(),a=Object.defineProperty,o=(e,t)=>a(e,`name`,{value:t,configurable:!0}),s=r.createContext(void 0),c=o(e=>{let{dir:t,children:n}=e;return(0,i.jsx)(s.Provider,{value:t,children:n})},`DirectionProvider`);function l(e){let t=r.useContext(s);return e||t||`ltr`}o(l,`useDirection`);export{l as n,c as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./forbidden-CR1Ni-Ck.js";var t=e;export{t as component};

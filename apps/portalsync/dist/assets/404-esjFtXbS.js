@@ -1,0 +1,1 @@
+import{p as e}from"./index-gIV56n_S.js";var t=e;export{t as component};

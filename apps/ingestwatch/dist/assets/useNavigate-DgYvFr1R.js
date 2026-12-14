@@ -1,0 +1,1 @@
+import{t as e}from"./useRouter-BsG9fRJS.js";import{n as t,s as n}from"./jsx-runtime-B4UN2VIk.js";var r=n(t(),1);function i(t){let n=e();return r.useCallback(e=>n.navigate({...e,from:e.from??t?.from}),[t?.from,n])}export{i as t};

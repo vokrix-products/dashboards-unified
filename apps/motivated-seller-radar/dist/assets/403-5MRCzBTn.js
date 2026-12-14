@@ -1,0 +1,1 @@
+import{t as e}from"./forbidden-q4-LV7IN.js";var t=e;export{t as component};

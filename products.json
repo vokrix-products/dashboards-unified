@@ -1,0 +1,260 @@
+[
+  {
+    "slug": "billing",
+    "domains": [
+      "billing.vokrix.co"
+    ],
+    "product_id": null,
+    "container": "zqcaqedyksfrwpwqwvhkawm6-20261211T081532"
+  },
+  {
+    "slug": "claimpack",
+    "domains": [
+      "claimpack.vokrix.co"
+    ],
+    "product_id": "claimpack",
+    "container": "cludejxytijxzhgnfv4a7s8u-184944204941"
+  },
+  {
+    "slug": "commercial-property-manager-cam-reconcil",
+    "domains": [
+      "commercial-property-manager-cam-reconcil.vokrix.co"
+    ],
+    "product_id": "commercial-property-manager-cam-reconcil",
+    "container": "lwgxmpurwirrgg7xj1jjvxgu-185629703465"
+  },
+  {
+    "slug": "construction-subcontractor-lien-waiver-c",
+    "domains": [
+      "construction-subcontractor-lien-waiver-c.vokrix.co"
+    ],
+    "product_id": "construction-subcontractor-lien-waiver-c",
+    "container": "zhs4ijct2r2tf651ysdjnqcs-185630951972"
+  },
+  {
+    "slug": "contract-renewal-monitor",
+    "domains": [
+      "contract-renewal-monitor.vokrix.co"
+    ],
+    "product_id": "contract-renewal-monitor",
+    "container": "mjdttbkfswqipivqjhwag4zc-185659505248"
+  },
+  {
+    "slug": "dynamic-api",
+    "domains": [
+      "dynamic-api.vokrix.co"
+    ],
+    "product_id": null,
+    "container": "pelegc3tjexz3meeam60whp1-20261214T104637"
+  },
+  {
+    "slug": "dynamic-product-api",
+    "domains": [
+      "dynamic-product-api.vokrix.co",
+      "www.dynamic-product-api.vokrix.co"
+    ],
+    "product_id": null,
+    "container": "lkzi8j3ibubykujq8ngxp3gb-20261214T090038"
+  },
+  {
+    "slug": "franchise-royalty-self-reporting-aggrega",
+    "domains": [
+      "franchise-royalty-self-reporting-aggrega.vokrix.co"
+    ],
+    "product_id": "franchise-royalty-self-reporting-aggrega",
+    "container": "k2fzg0axms5zo7fvg3fhy4u6-185810719574"
+  },
+  {
+    "slug": "freight-broker-carrier-onboarding-packet",
+    "domains": [
+      "freight-broker-carrier-onboarding-packet.vokrix.co"
+    ],
+    "product_id": "freight-broker-carrier-onboarding-packet",
+    "container": "1jycpmg6ukxzh2ricuutjmcp-20261116T104518"
+  },
+  {
+    "slug": "freightauditor-freight-invoice-audit",
+    "domains": [
+      "freightauditor-freight-invoice-audit.vokrix.co"
+    ],
+    "product_id": "freightauditor-freight-invoice-audit",
+    "container": "xte8pkuq9gkdkoutwvozrbcy-20261115T085759"
+  },
+  {
+    "slug": "github-mcp",
+    "domains": [
+      "github-mcp.vokrix.co"
+    ],
+    "product_id": null,
+    "container": "55erpwg7aefq4pd6okdyrsn1-140154118573"
+  },
+  {
+    "slug": "grantledger",
+    "domains": [
+      "grantledger.vokrix.co"
+    ],
+    "product_id": "grantledger",
+    "container": "lmtpsxuldx4qadbb6fwsw40c-190024889147"
+  },
+  {
+    "slug": "independent-contractor-smb-monthly-actua",
+    "domains": [
+      "independent-contractor-smb-monthly-actua.vokrix.co"
+    ],
+    "product_id": "independent-contractor-smb-monthly-actua",
+    "container": "swk9tbx1fngd5qwitfglsfbt-190112868486"
+  },
+  {
+    "slug": "independent-restaurant-supplier-invoice",
+    "domains": [
+      "independent-restaurant-supplier-invoice.vokrix.co"
+    ],
+    "product_id": "independent-restaurant-supplier-invoice-",
+    "container": "jobzfjwk9alew44llqcscujf-190124873289"
+  },
+  {
+    "slug": "ingestwatch",
+    "domains": [
+      "ingestwatch.vokrix.co"
+    ],
+    "product_id": "ingestwatch",
+    "container": "pui21q5ab3hre3ojvdu5d92z-20261118T170638"
+  },
+  {
+    "slug": "mem0",
+    "domains": [
+      "mem0.vokrix.co"
+    ],
+    "product_id": null,
+    "container": "ymlhi5u2w1amazg38wbi9b3k-20261213T073533"
+  },
+  {
+    "slug": "motivated-seller-radar",
+    "domains": [
+      "motivated-seller-radar.vokrix.co"
+    ],
+    "product_id": "motivated-seller-radar",
+    "container": "rhs2yhfd3pfyaxq3jozeyoo6-20261110T055720"
+  },
+  {
+    "slug": "multi-unit-restaurant-qsr-franchisee-sup",
+    "domains": [
+      "multi-unit-restaurant-qsr-franchisee-sup.vokrix.co"
+    ],
+    "product_id": "multi-unit-restaurant-qsr-franchisee-sup",
+    "container": "msxergn0n8koyn4r686vaumg-190255081596"
+  },
+  {
+    "slug": "officesync",
+    "domains": [
+      "officesync.vokrix.co"
+    ],
+    "product_id": "officesync",
+    "container": "am0qhcsuaf3uvrp6sm20q3fo-190432900462"
+  },
+  {
+    "slug": "poinvoicematcher-purchase-order-to-invoi",
+    "domains": [
+      "poinvoicematcher-purchase-order-to-invoi.vokrix.co"
+    ],
+    "product_id": "poinvoicematcher-purchase-order-to-invoi",
+    "container": "nf67tcyqejixscpgb4q9xe5e-190432913043"
+  },
+  {
+    "slug": "portalsync",
+    "domains": [
+      "portalsync.vokrix.co"
+    ],
+    "product_id": "portalsync",
+    "container": "rtwdgsxslhjcm5c1s72idxey-073717902107"
+  },
+  {
+    "slug": "pricingcompliancemonitor-retail-map-pric",
+    "domains": [
+      "pricingcompliancemonitor-retail-map-pric.vokrix.co"
+    ],
+    "product_id": "pricingcompliancemonitor-retail-map-pric",
+    "container": "ytutllwz6sbtr163f5j8ij32-190602348261"
+  },
+  {
+    "slug": "product-api",
+    "domains": [
+      "product-api.vokrix.co"
+    ],
+    "product_id": null,
+    "container": "jhzzglnvodzrdbpztmvoxbdd-20261016T115310"
+  },
+  {
+    "slug": "reply",
+    "domains": [
+      "reply.vokrix.co"
+    ],
+    "product_id": null,
+    "container": "etj3chhor1xuprixnyyxy9ya-20261206T061838"
+  },
+  {
+    "slug": "small-freight-brokerage-rate-confirmatio",
+    "domains": [
+      "small-freight-brokerage-rate-confirmatio.vokrix.co"
+    ],
+    "product_id": "small-freight-brokerage-rate-confirmatio",
+    "container": "wf0bmndoqtjjjkfwq2lokn2s-210108014913"
+  },
+  {
+    "slug": "smb-contractor-1099-payment-threshold-tr",
+    "domains": [
+      "smb-contractor-1099-payment-threshold-tr.vokrix.co"
+    ],
+    "product_id": "smb-contractor-1099-payment-threshold-tr",
+    "container": "2qjbxutttapjaqo5zc53xyr6-190733723508"
+  },
+  {
+    "slug": "subcontractor-coi-certificate-of-insuran",
+    "domains": [
+      "subcontractor-coi-certificate-of-insuran.vokrix.co"
+    ],
+    "product_id": "subcontractor-coi-certificate-of-insuran",
+    "container": "t5sowitqkhebrw8hyzzwlxt1-190904982781"
+  },
+  {
+    "slug": "subledger",
+    "domains": [
+      "subledger.vokrix.co"
+    ],
+    "product_id": "subledger",
+    "container": "ycecfgiomaxg3kswkaunps5h-190904995694"
+  },
+  {
+    "slug": "uk-eu-smb-late-payment-admin-auto-chaser",
+    "domains": [
+      "uk-eu-smb-late-payment-admin-auto-chaser.vokrix.co"
+    ],
+    "product_id": "uk-eu-smb-late-payment-admin-auto-chaser",
+    "container": "2t729ikw43u8kpiaz23488rd-190929523052"
+  },
+  {
+    "slug": "violationdesk",
+    "domains": [
+      "violationdesk.vokrix.co"
+    ],
+    "product_id": "violationdesk",
+    "container": "efm8vtaylco0r6ee3cnzedyc-191032882301"
+  },
+  {
+    "slug": "vokrix",
+    "domains": [
+      "vokrix.co",
+      "www.vokrix.co"
+    ],
+    "product_id": null,
+    "container": "fexabuminy6lsoi3cauqwpau-20261214T122538"
+  },
+  {
+    "slug": "xactimate-pricelist-monthly-update-marku",
+    "domains": [
+      "xactimate-pricelist-monthly-update-marku.vokrix.co"
+    ],
+    "product_id": "xactimate-pricelist-monthly-update-marku",
+    "container": "dxy7fa5rcyyogftdxg0h38iw-20261115T061358"
+  }
+]

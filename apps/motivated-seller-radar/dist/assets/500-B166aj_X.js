@@ -1,0 +1,1 @@
+import{y as e}from"./index-BW1KYMp6.js";var t=e;export{t as component};
